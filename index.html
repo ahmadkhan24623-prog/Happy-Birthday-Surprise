@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Ahmad Khan!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="happyBirthDay.css">
+</head>
+
+<body id="main-body">
+
+    <div id="start-screen"
+        style="position:fixed; top:0; left:0; width:100%; height:100%; background:#fff5f8; z-index:20000; display:flex; justify-content:center; align-items:center;">
+        <button class="btn-main" onclick="beginExperience()">Open Your Surprise 🎁</button>
+    </div>
+
+    <div id="countdown-overlay" style="display:none;">
+        <h1 id="countdown-number">5</h1>
+    </div>
+
+    <div id="fireworks-container"></div>
+
+    <audio id="birthdaySong" src="Birthday_song.mp4" preload="auto" playsinline></audio>
+
+    <section class="hero" id="hero-section">
+        <div class="hero-content">
+            <h1 class="typing-text" id="birthday-title">Happy Birthday, Ahmad Khan!</h1>
+            <p class="hero-subtext">Celebrating the legend, the joy, and the light you bring to our lives.</p>
+            <button class="btn-main" onclick="revealEverything()">Start the Magic 🪄</button>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery-section">
+        <h2 class="section-title">Pure Happiness Captured</h2>
+        <div class="gallery-grid">
+            <div class="photo-card"><img src="pic8.jfif"></div>
+            <div class="photo-card"><img src="piuc2.jfif"></div>
+            <div class="photo-card"><img src="pic3.jfif"></div>
+            <div class="photo-card"><img src="pic4.jfif"></div>
+            <div class="photo-card"><img src="pic5.jfif"></div>
+            <div class="photo-card"><img src="pic9.jfif"></div>
+        </div>
+    </section>
+
+    <section class="message-section" id="message-section">
+        <div class="glass-card">
+            <div class="floating-heart">💝</div>
+            <h2 class="message-title">A Message for You</h2>
+            <div class="message-content">
+                <p>To <strong>Ahmad Khan</strong>, a person who defines kindness and strength.</p>
+                <p> Wishing you a very Happy Birthday. They say time changes everything, but for me, one thing has
+                    stayed the same for 5 years—how much you mean to me. It might be my first time wishing you, but
+                    you’ve been in my thoughts every single day. I hope this year brings us closer than we’ve ever been.
+                </p>
+                <p class="final-wish">May every dream you chase become a reality. ✨</p>
+                <p class="signature">💝</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="happyBirthDay.js"></script>
+</body>
+
+</html>
